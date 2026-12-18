@@ -1,0 +1,9 @@
+# macOS Finder metadata
+.DS_Store
+
+# Local backup folders and operation logs
+.backups/
+.operations.log
+
+# Dependencies
+node_modules/
